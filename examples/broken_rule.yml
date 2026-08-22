@@ -1,0 +1,11 @@
+title: Broken Example Rule
+logsource:
+  product: windows
+detection:
+  selection:
+    EventID: 4688
+  emptysel:
+  unused_sel:
+    TargetFilename|endswith: '.txt'
+  condition: selection and filtr
+  condition: selection and notdefined
